@@ -1,12 +1,12 @@
-# smart-motion-detection-group-15
-Human activity recognition from smartphone sensors using Random Forest, CNN and LSTM, with encrypted IoT data and attack tests. IoT Group 15.
-# Smart Motion Detection – IoT Group 15
+# smart-motion-detection-group-14
+Human activity recognition from smartphone sensors using Random Forest, CNN and LSTM, with encrypted IoT data and attack tests. IoT Group 14.
+# Smart Motion Detection – IoT Group 14
 
 Human activity recognition from smartphone sensors (accelerometer, gyroscope and linear acceleration), recorded with the phyphox app.
 
 **Activities:** Walking, Walking Upstairs, Walking Downstairs, Sitting, Standing
 **Data:** 6 members (P01–P06) × 5 activities × 3 trials = 90 recordings, 292,029 rows after cleaning
-**Kaggle notebook:** https://www.kaggle.com/code/riiayesha/smart-motion-detection-group-15
+**Kaggle notebook:** https://www.kaggle.com/code/riiayesha/smart-motion-detection-group-14
 
 ## Team
 
